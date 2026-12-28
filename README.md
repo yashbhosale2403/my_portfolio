@@ -9,7 +9,7 @@ Local preview: `py -m http.server 8123 --bind 127.0.0.1`
 
 ## The scene
 
-`sea.js` draws the sea, sky and light beam with WebGL. The lighthouse and boats are inline SVG in `index.html`; each boat's text and link are in its `data-` attributes. It respects the reduced motion setting.
+`water.js` draws the sea, sky and light beam with WebGL, in a worker so it cannot freeze the page. `sea.js` runs the scene and tells it what to draw. The lighthouse and boats are inline SVG in `index.html`; each boat's text and link are in its `data-` attributes. It respects the reduced motion setting.
 
 ## The music
 

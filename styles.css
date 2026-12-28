@@ -48,6 +48,8 @@ button, input { font: inherit; color: inherit; }
 .badge.c { background: #E8F3BE; }
 
 /* The scene is fixed behind the page; sunset becomes night as you scroll. */
+#sea { opacity: 0; transition: opacity .4s; }
+#sea.on { opacity: 1; }
 .scene { position: fixed; inset: 0 0 auto; height: 100vh; height: 100lvh; overflow: hidden; background: linear-gradient(#A3D6E0, #FAE6DE 38%, #FCBDC7 54%, #9ED3DC 54%, #4A8CA0); }
 #sea, #life { position: absolute; inset: 0; width: 100%; height: 100%; }
 #life { pointer-events: none; }
@@ -249,6 +251,8 @@ html:not(.js) .term-open { display: none; }
 
 /* Opening: dark, the lamp comes on, the name lights up. Timed with opening() in sea.js.
    Every animation ends on its own, so nothing stays hidden if a script fails. */
+/* Night colours behind the sea until water.js has drawn it. */
+.intro .scene { background: linear-gradient(#26384F, #456382 34%, #788FA8 54%, #3A5872 54%, #1D3347); }
 .intro .scene::after { content: ""; position: absolute; inset: 0; background: #141C2A; opacity: 0; animation: lift .5s; }
 .intro .hero h1 { animation: name-lit 2.3s; }
 .intro .hero > p, .intro .hero > .term-open { animation: late 2.3s; }
