@@ -1,0 +1,63 @@
+# Yash Bhosale
+
+> Cybersecurity and B.E. IT student in Pune, India, working on both attack and defence: web pentesting, SOC analysis and security tools in Python and Django. AIORI-3 Special Prize winner, Top 1% on TryHackMe, CCNA, CompTIA Security+.
+
+## Contact
+- Email: yashbhosale2403@gmail.com
+- Phone: +91 97302 92672
+- LinkedIn: https://www.linkedin.com/in/yashq/
+- GitHub: https://github.com/yashbhosale2403
+- TryHackMe: https://tryhackme.com/p/yashbhosale2403
+- Resume PDF: https://yashbhosale.vercel.app/Yash_Bhosale_Resume.pdf
+- Structured resume: https://yashbhosale.vercel.app/resume.json
+
+## Hackathons and CTFs
+- AIORI-3 West Regional Hackathon, Pune, 2026: Special Prize, Cyber Security track, Team Arixa. 20 teams shortlisted for the zone.
+- SCIT CTF 2025: 10th of 25 teams, 18 flags, led Team Sky Infiltrators.
+- TryHackMe: Top 1% worldwide, global rank 17,318, India rank 2,055, 189+ rooms, 47 badges (as of 23 March 2026).
+- Smart India Hackathon builds: SENTINEL-X (SIH26149) and SecureDocs (SIH26190).
+
+## Projects
+- [ARIXA Forensic Timeline](https://github.com/yashbhosale2403/arixa): Rebuilds one UTC incident timeline from server logs. 13 MITRE ATT&CK detection rules, SHA-256 chain of custody. Python, Streamlit, SQLite.
+- [DjangoShield](https://github.com/yashbhosale2403/web-venerability-scanner-): Web vulnerability scanner (DAST) with 10 detectors, OWASP and CWE mapping, 169 tests. Django, Celery, Redis.
+- [DjangoGoat: ByteForge](https://github.com/yashbhosale2403/lab-for-owasp-top-10-testing): Intentionally vulnerable store with 12 vulnerable flows, each with a safe twin. Django.
+- [XSS-Reflected-Scanner](https://github.com/yashbhosale2403/XSS-Reflected-Scanner): Reflected XSS scanner with context checks and severity ratings. Python. Team lead, January 2026.
+- [CyberSentinel](https://github.com/yashbhosale2403/SOC-Threat-Detection): SOC platform prototype with rules, Isolation Forest anomaly detection and analyst-approved response.
+- [SENTINEL-X](https://github.com/yashbhosale2403/data-cleaning): NIST SP 800-88 media sanitisation, file recovery and hash-chained audit log. Django, HTMX.
+- [SecureDocs](https://github.com/yashbhosale2403/sih): Chain-of-custody document system with a SHA-256 Merkle ledger. Django REST Framework.
+- [Phishing URL Detection Tool](https://github.com/yashbhosale2403/Phishing-URL-Detection-Tool): Random Forest URL classifier. Team lead, December 2025.
+- [USB Wipe Tool](https://github.com/yashbhosale2403/SIH-Secure-Data-Wipe): Safe removable-drive wiping on Windows. Django, psutil. September 2025.
+- [Tapeflicker](https://github.com/yashbhosale2403/Tapeflicker): Learning platform for tech and cybersecurity courses. Founder and CEO.
+- [AURA](https://github.com/yashbhosale2403/aura-desktop-ai-agent-): Windows voice assistant, online and offline. Python, PySide6, Gemini.
+
+## Experience
+- Hack Secure (remote), Cyber Security Intern, Red Teaming, Apr 2025 to May 2025. 10+ offensive labs, 20+ endpoints assessed.
+- Mastercard Cybersecurity Virtual Experience Program on Forage, trainee (simulation), Jun 2024.
+- Google Cybersecurity Professional Program, virtual junior security analyst (simulation), Jan 2024 to Jun 2024. 15+ simulated incidents, 6+ reports.
+
+## Certifications
+- CCNA, Cisco, 9 September 2024
+- CompTIA Security+, 11 May 2024
+- SOC Level 1, TryHackMe, 23 March 2026
+- Google Cybersecurity Professional Certificate
+
+## Education
+- B.E. in Information Technology, International Institute of Information Technology (I²IT), Pune, expected May 2027
+- Diploma in Cyber Security, CRAW Security (online), 2024 to 2025
+
+## Leadership
+- Technical Team Lead, IEEE Student Branch, I²IT Pune, Aug 2025 to present
+- Tech Lead (IT Branch), Cybersecurity CV Club, I²IT Pune, Aug 2024 to Dec 2025
+- PR Member, Google Developer Student Clubs, I²IT Pune, Aug 2023 to Aug 2024
+- Technical Support Team Member, ACM, I²IT Pune, Aug 2023 to Aug 2024
+
+## Skills
+- Security: web pentesting, bug bounty, OWASP Top 10, recon, vulnerability assessment, security reporting
+- Tools: Nmap, Burp Suite, OWASP ZAP, Wireshark, Metasploit, Hydra, Nikto, Nessus, Splunk, ELK Stack, Zeek, Suricata, tcpdump, Sysmon, OSQuery
+- Programming: Python, Java, Bash, JavaScript, SQL
+- Web: Django, Flask, React.js, REST APIs, HTML5, CSS3, Bootstrap, Tailwind CSS
+- Cloud and DevOps: Docker, AWS, Google Cloud, Git, GitHub
+- Systems: Kali Linux, Windows
+
+## Book
+- 404 Future Not Found: A Cryptic Journey (2026), a 146-page cybersecurity thriller. Kindle: https://www.amazon.in/dp/B0H8K3CFYQ Paperback: https://www.amazon.com/dp/B0H8K3WS8Q

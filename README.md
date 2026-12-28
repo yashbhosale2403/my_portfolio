@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Yash Bhosale portfolio
 
-## Getting Started
+Static site with no build step. Edit `index.html`, `styles.css`, `sea.js` and `music.js`.
 
-First, run the development server:
+When facts change, also update `llms.txt`, `resume.json`, the JSON-LD block in `index.html` and `Yash_Bhosale_Resume.pdf`. Change the dates in `sitemap.xml` and `dateModified` in the JSON-LD too.
+The site address `https://yashbhosale.vercel.app` appears in `index.html`, `llms.txt`, `resume.json`, `robots.txt`, `sitemap.xml` and `.well-known/security.txt`. Change it in all of them if the domain changes. Renew `Expires` in `security.txt` before December 2027.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Local preview: `py -m http.server 8123 --bind 127.0.0.1`
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## The scene
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+`sea.js` draws the sea, sky and light beam with WebGL. The lighthouse and boats are inline SVG in `index.html`; each boat's text and link are in its `data-` attributes. It respects the reduced motion setting.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## The music
 
-## Learn More
+`music.js` composes the sound live with Web Audio, so there are no audio files or licences to manage. It is on by default, but browsers block sound until the visitor's first click, tap or key press, so it starts then. Turning it off is remembered in `localStorage`.
 
-To learn more about Next.js, take a look at the following resources:
+## The badges
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Each achievement badge is an inline SVG link in `index.html`, inside `.stickers`. `.a1` to `.a12` in `styles.css` set the tilt.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Each badge opens a pop-up with the text in its `data-story` and peels on hover (`extras.js`). The handwritten summary in the middle is `.note` in the same list.
 
-## Deploy on Vercel
+## Extras
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Section icons are inline SVGs (`.sec`), and `<mark>` is the highlighter pen. Keep it to one key fact per item.
+- Section titles decode once (`extras.js`). The name glows where the beam crosses it (`lightName()` in `sea.js`); the lines and button below it react in `lightRest()`.
+- The 30-second view is `#quick` in `index.html`, opened by `quick.js`. Update its five facts when the main page changes.
+- A small boat on the top bar shows reading progress and leans while you scroll (`voyage.js`, `.voyage` in `styles.css`).
+- `boot.js` starts the opening, once per visit. `opening()` in `sea.js` and the `.intro` rules in `styles.css` share its timing.
+- The sky goes from sunset to night as you scroll (`onScroll()` in `sea.js`).
+- Terminal: use "Open my terminal" on the first screen, "Terminal" in the footer, or the backtick key. Commands are in `extras.js`.
+- Clicks and splashes play only while Music is on (`music.js`).
+- `life.js` draws the gulls, whales, dolphins, jumping fish, passing ship, wind, chimney smoke and shooting stars. The rolling waves are in the shader in `sea.js`.

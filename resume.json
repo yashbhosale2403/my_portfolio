@@ -1,0 +1,360 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Yash Bhosale",
+    "label": "Cybersecurity: web pentesting, SOC analysis and security tools",
+    "email": "yashbhosale2403@gmail.com",
+    "phone": "+91 9730292672",
+    "url": "https://yashbhosale.vercel.app/",
+    "summary": "Cybersecurity and B.E. IT student in Pune working on both attack and defence. AIORI-3 Special Prize winner, Top 1% on TryHackMe, CCNA, CompTIA Security+, founder of Tapeflicker and author of A Cryptic Journey.",
+    "location": {
+      "city": "Pune",
+      "region": "Maharashtra",
+      "countryCode": "IN"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "yashq",
+        "url": "https://www.linkedin.com/in/yashq/"
+      },
+      {
+        "network": "GitHub",
+        "username": "yashbhosale2403",
+        "url": "https://github.com/yashbhosale2403"
+      },
+      {
+        "network": "TryHackMe",
+        "username": "yashbhosale2403",
+        "url": "https://tryhackme.com/p/yashbhosale2403"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Hack Secure",
+      "position": "Cyber Security Intern (Red Teaming)",
+      "startDate": "2025-04",
+      "highlights": [
+        "Ran 10+ offensive security labs covering recon, vulnerability assessment and attack-path validation",
+        "Assessed 20+ endpoints and wrote a structured report with findings, reproduction steps and fixes",
+        "Used repeatable recon steps and documentation to reduce rework"
+      ],
+      "endDate": "2025-05"
+    },
+    {
+      "name": "Mastercard Cybersecurity Virtual Experience Program (Forage)",
+      "position": "Cybersecurity Trainee (Simulation)",
+      "startDate": "2024-06",
+      "highlights": [
+        "Analysed 5+ phishing and security scenarios",
+        "Recommended 3+ security improvements"
+      ],
+      "endDate": "2024-06"
+    },
+    {
+      "name": "Google Cybersecurity Professional Program (Virtual)",
+      "position": "Virtual Junior Security Analyst (Simulation)",
+      "startDate": "2024-01",
+      "highlights": [
+        "Investigated 15+ simulated incidents",
+        "Wrote 6+ security reports"
+      ],
+      "endDate": "2024-06"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "IEEE Student Branch, I²IT Pune",
+      "position": "Technical Team Lead",
+      "startDate": "2025-08",
+      "summary": "Lead a 3-member team that runs workshops and technical events"
+    },
+    {
+      "organization": "Cybersecurity CV Club, I²IT Pune",
+      "position": "Tech Lead (IT Branch)",
+      "startDate": "2024-08",
+      "summary": "Ran security guidance sessions and supported CTF practice",
+      "endDate": "2025-12"
+    },
+    {
+      "organization": "Google Developer Student Clubs, I²IT Pune",
+      "position": "PR Member",
+      "startDate": "2023-08",
+      "summary": "Contributed to developer workshops",
+      "endDate": "2024-08"
+    },
+    {
+      "organization": "ACM, I²IT Pune",
+      "position": "Technical Support Team Member",
+      "startDate": "2023-08",
+      "summary": "Took part in technical events and competitions",
+      "endDate": "2024-08"
+    }
+  ],
+  "education": [
+    {
+      "institution": "International Institute of Information Technology (I²IT), Pune",
+      "area": "Information Technology",
+      "studyType": "B.E.",
+      "endDate": "2027-05",
+      "courses": [
+        "DSA",
+        "OOP",
+        "DBMS",
+        "Computer Networks",
+        "Operating Systems",
+        "Computer Organization",
+        "Web Development",
+        "Information Security",
+        "Cryptography",
+        "Network Security",
+        "AI/ML"
+      ]
+    },
+    {
+      "institution": "CRAW Security (Online)",
+      "area": "Cyber Security",
+      "studyType": "Diploma",
+      "startDate": "2024",
+      "endDate": "2025",
+      "courses": [
+        "VAPT",
+        "Web Application Security (OWASP Top 10)",
+        "Network Security",
+        "Linux Security",
+        "Reconnaissance",
+        "SIEM Basics",
+        "Incident Response",
+        "Cryptography Basics"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Special Prize, Cyber Security track, AIORI-3 West Regional Hackathon",
+      "date": "2026",
+      "awarder": "AIORI-3"
+    },
+    {
+      "title": "Top 1% worldwide (global rank 17,318)",
+      "date": "2026-03-23",
+      "awarder": "TryHackMe"
+    },
+    {
+      "title": "10th of 25 teams, SCIT CTF 2025",
+      "date": "2025",
+      "awarder": "Symbiosis Centre for Information Technology"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "CCNA",
+      "date": "2024-09-09",
+      "issuer": "Cisco"
+    },
+    {
+      "name": "CompTIA Security+",
+      "date": "2024-05-11",
+      "issuer": "CompTIA"
+    },
+    {
+      "name": "SOC Level 1",
+      "date": "2026-03-23",
+      "issuer": "TryHackMe"
+    },
+    {
+      "name": "Google Cybersecurity Professional Certificate",
+      "issuer": "Google"
+    }
+  ],
+  "publications": [
+    {
+      "name": "404 Future Not Found: A Cryptic Journey",
+      "publisher": "Amazon",
+      "releaseDate": "2026",
+      "url": "https://www.amazon.in/dp/B0H8K3CFYQ",
+      "summary": "A 146-page cybersecurity thriller"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Security",
+      "keywords": [
+        "Web Pentesting",
+        "Bug Bounty",
+        "OWASP Top 10",
+        "Recon Methodology",
+        "Vulnerability Assessment",
+        "Security Reporting"
+      ]
+    },
+    {
+      "name": "Security tools",
+      "keywords": [
+        "Nmap",
+        "Burp Suite",
+        "OWASP ZAP",
+        "Wireshark",
+        "Metasploit",
+        "Hydra",
+        "Nikto",
+        "Nessus",
+        "Splunk",
+        "ELK Stack",
+        "Zeek",
+        "Suricata",
+        "tcpdump",
+        "Sysmon",
+        "OSQuery"
+      ]
+    },
+    {
+      "name": "Programming",
+      "keywords": [
+        "Python",
+        "Java",
+        "Bash",
+        "JavaScript",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Web development",
+      "keywords": [
+        "Django",
+        "Flask",
+        "React.js",
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "Tailwind CSS",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Cloud and DevOps",
+      "keywords": [
+        "Docker",
+        "AWS",
+        "Google Cloud (GCP)",
+        "Git",
+        "GitHub"
+      ]
+    },
+    {
+      "name": "Operating systems",
+      "keywords": [
+        "Kali Linux",
+        "Windows"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "ARIXA Forensic Timeline",
+      "url": "https://github.com/yashbhosale2403/arixa",
+      "description": "Rebuilds one UTC incident timeline from server logs with 13 MITRE ATT&CK rules and a SHA-256 chain of custody",
+      "keywords": [
+        "Python",
+        "Streamlit",
+        "DFIR"
+      ]
+    },
+    {
+      "name": "DjangoShield",
+      "url": "https://github.com/yashbhosale2403/web-venerability-scanner-",
+      "description": "Web vulnerability scanner with 10 detectors and 169 tests",
+      "keywords": [
+        "Django",
+        "Celery",
+        "Redis",
+        "DAST"
+      ]
+    },
+    {
+      "name": "DjangoGoat: ByteForge",
+      "url": "https://github.com/yashbhosale2403/lab-for-owasp-top-10-testing",
+      "description": "Intentionally vulnerable store with 12 vulnerable flows and safe twins",
+      "keywords": [
+        "Django",
+        "OWASP"
+      ]
+    },
+    {
+      "name": "XSS-Reflected-Scanner",
+      "url": "https://github.com/yashbhosale2403/XSS-Reflected-Scanner",
+      "description": "Reflected XSS scanner with context checks",
+      "keywords": [
+        "Python",
+        "XSS"
+      ]
+    },
+    {
+      "name": "CyberSentinel",
+      "url": "https://github.com/yashbhosale2403/SOC-Threat-Detection",
+      "description": "SOC threat detection and response prototype",
+      "keywords": [
+        "Python",
+        "Isolation Forest",
+        "MITRE ATT&CK"
+      ]
+    },
+    {
+      "name": "SENTINEL-X",
+      "url": "https://github.com/yashbhosale2403/data-cleaning",
+      "description": "NIST SP 800-88 sanitisation, file recovery and hash-chained audit log",
+      "keywords": [
+        "Django",
+        "Forensics"
+      ]
+    },
+    {
+      "name": "SecureDocs",
+      "url": "https://github.com/yashbhosale2403/sih",
+      "description": "Chain-of-custody document system with a Merkle ledger",
+      "keywords": [
+        "Django",
+        "DRF"
+      ]
+    },
+    {
+      "name": "Phishing URL Detection Tool",
+      "url": "https://github.com/yashbhosale2403/Phishing-URL-Detection-Tool",
+      "description": "Random Forest phishing URL classifier",
+      "keywords": [
+        "Python",
+        "scikit-learn"
+      ]
+    },
+    {
+      "name": "USB Wipe Tool",
+      "url": "https://github.com/yashbhosale2403/SIH-Secure-Data-Wipe",
+      "description": "Safe removable-drive wiping on Windows",
+      "keywords": [
+        "Django",
+        "psutil"
+      ]
+    },
+    {
+      "name": "Tapeflicker",
+      "url": "https://github.com/yashbhosale2403/Tapeflicker",
+      "description": "Learning platform for tech and cybersecurity courses",
+      "keywords": [
+        "Django",
+        "Channels",
+        "Firebase"
+      ]
+    },
+    {
+      "name": "AURA",
+      "url": "https://github.com/yashbhosale2403/aura-desktop-ai-agent-",
+      "description": "Windows voice assistant, online and offline",
+      "keywords": [
+        "Python",
+        "PySide6",
+        "Gemini"
+      ]
+    }
+  ]
+}
