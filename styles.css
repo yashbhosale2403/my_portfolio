@@ -370,8 +370,9 @@ html:not(.js) .quick-open { display: none; }
 .stickers .note { grid-column: 3 / 5; grid-row: 1 / 4; }
 .paper { padding: 26px 16px 26px 42px; font-size: 18px; line-height: 26px; background: linear-gradient(90deg, transparent 30px, #E79BB0 30px 32px, transparent 32px), repeating-linear-gradient(transparent 0 25px, #C9DDE2 25px 26px), #FDFEF4; }
 .paper h3 { font-size: 25px; line-height: 26px; }
-.paper p { margin-bottom: 26px; }
-.paper .sign { margin: -26px 0 0; font-size: 23px; }
+.paper p { margin-bottom: 0; }
+.paper b { font-weight: 700; color: var(--deep); }
+.paper .sign { margin: 0; font-size: 23px; }
 @media (max-width: 860px) {
   .stickers { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .stickers .note { grid-column: 1 / -1; grid-row: 2; margin: 14px 0 6px; }
@@ -381,6 +382,4 @@ html:not(.js) .quick-open { display: none; }
   .stickers .note { grid-row: 3; }
   .stickers .n { font-size: 23px; }
   .paper { padding: 26px 14px 0 42px; }
-  .paper p { margin-bottom: 0; }
-  .paper .sign { margin: 0; }
 }
